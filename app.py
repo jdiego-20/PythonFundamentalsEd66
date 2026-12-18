@@ -8,8 +8,8 @@ modulo = st.sidebar.selectbox("Seleccione un módulo", ["Listas", "Arreglos", "F
 
 if modulo == "Listas":
   st.write("Te encuentras en el módulo de Listas.")
-  valor_inicial = st.number_input("Ingresa el valor inicial de tu Lista", value = 0)
-  valor_final = st.number_input("Ingresa el valor final de tu Lista", value = 10)
+  valor_inicial = st.number_input("Ingresa el valor inicial de tu Lista", value = 0) # Valor predeterminado es 0
+  valor_final = st.number_input("Ingresa el valor final de tu Lista", value = 10) # Valor predeterminado es 10
   
   lista = list(range(valor_inicial, valor_final))
   
